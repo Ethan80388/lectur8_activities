@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Activity 1</title>
+    </head>
+    <body>
+
+        <script>
+            var words = ["Jump", "Run", "Walk", "Jog", "Sleep"]
+            var numbers = [2, 3, 5, 8, 7]
+            document.getElementById("nameResult").innerHTML="Words: " + words;
+            document.getElementById("countResult").innerHTML="Numbers: " + numbers;
+            document.getElementById("labelResult").innerHTML="Press The Button Above!"
+            function sortAZ()   {words.sortAZ()};
+            document.getElementById("nameResult").innerHTML="A to Z: " + words;
+            function sortAZ()   {words.sortAZ()}; words.reverse()
+            document.getElementById("nameResult").innerHTML="Z to A: " + words;
+            numbers.sort(function(a, b){return b-a;});
+            document.getElementById("countResult").innerHTML="Z to A: " + numbers;
+            numbers.sort(function(a, b){return a-b;});
+            document.getElementById("countResult").innerHTML="A to Z: " + numbers;
+
+            function addlabel() {var l =numbers.map(function(c){return c + "numbers";})
+            document.getElementById("labelResult").innerHTML= "Labelled: " + l;
+        }
+
+        </script>
+    </body>
+</html>
